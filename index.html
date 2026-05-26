@@ -1,0 +1,1057 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janani B | Assistant Professor, Department of English</title>
+    <meta name="description" content="Dr. Janani B - Assistant Professor of English with over 12 years of teaching experience in higher education. Specializing in English language, literature, critical thinking, and academic writing.">
+    <meta name="keywords" content="Janani B, Assistant Professor, English, Literature, Academic Writing, Higher Education, Faculty">
+    <meta name="author" content="Janani B">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+
+    <style>
+        :root {
+            --primary: #3a2e3f;
+            --primary-light: #5c4a63;
+            --accent: #8b6b4a;
+            --accent-light: #b8936e;
+            --gold: #c9a96e;
+            --gold-light: #e8d5b0;
+            --bg-cream: #fdfaf5;
+            --bg-white: #ffffff;
+            --text-dark: #2c2420;
+            --text-medium: #4a403a;
+            --text-light: #6b5f57;
+            --border: #e0d5c7;
+            --shadow-sm: 0 2px 8px rgba(58, 46, 63, 0.06);
+            --shadow-md: 0 6px 24px rgba(58, 46, 63, 0.10);
+            --shadow-lg: 0 12px 40px rgba(58, 46, 63, 0.14);
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 20px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-heading: 'Georgia', 'Times New Roman', 'Palatino Linotype', 'Book Antiqua', serif;
+            --font-body: 'Segoe UI', 'Inter', 'Helvetica Neue', 'Arial', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            line-height: 1.7;
+            letter-spacing: 0.01em;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ────────── Navigation ────────── */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+            transition: var(--transition);
+            padding: 0 2rem;
+        }
+
+        .nav.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            white-space: nowrap;
+        }
+
+        .nav-logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 0.3rem;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding: 0.5rem 0.9rem;
+            border-radius: 6px;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            color: var(--accent);
+            background: var(--gold-light);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            color: var(--primary);
+            font-size: 1.6rem;
+            line-height: 1;
+        }
+
+        /* ────────── Hero Section ────────── */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 7rem 2rem 4rem;
+            background: linear-gradient(170deg, #fdfaf5 0%, #f7f1e8 40%, #f0e8d8 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -120px;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(201, 169, 110, 0.10) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            left: -80px;
+            width: 360px;
+            height: 360px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(58, 46, 63, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 0.9s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--bg-white);
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.8rem;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.4rem, 5vw, 3.6rem);
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 0.6rem;
+            letter-spacing: -0.01em;
+        }
+
+        .hero h1 .highlight {
+            color: var(--accent);
+            position: relative;
+        }
+
+        .hero h2 {
+            font-family: var(--font-body);
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--text-light);
+            margin-bottom: 1.6rem;
+            letter-spacing: 0.03em;
+        }
+
+        .hero-tagline {
+            font-size: 1.05rem;
+            color: var(--text-medium);
+            max-width: 620px;
+            margin: 0 auto 2.2rem;
+            line-height: 1.8;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+            box-shadow: 0 4px 14px rgba(139, 107, 74, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: #7a5d3e;
+            border-color: #7a5d3e;
+            box-shadow: 0 6px 20px rgba(139, 107, 74, 0.35);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border-color: var(--border);
+        }
+
+        .btn-outline:hover {
+            background: var(--bg-white);
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* ────────── Section Styles ────────── */
+        .section {
+            padding: 5rem 2rem;
+        }
+
+        .section-alt {
+            background: var(--bg-white);
+        }
+
+        .section-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+
+        .section-line {
+            width: 50px;
+            height: 3px;
+            background: var(--gold);
+            border-radius: 2px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* ────────── About Section ────────── */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-text p {
+            color: var(--text-medium);
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .highlight-card {
+            background: var(--bg-cream);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 1.4rem;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .highlight-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-3px);
+            border-color: var(--gold);
+        }
+
+        .highlight-number {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--accent);
+            display: block;
+            line-height: 1;
+            margin-bottom: 0.3rem;
+        }
+
+        .highlight-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* ────────── Expertise ────────── */
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 1.2rem;
+        }
+
+        .expertise-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 1.6rem;
+            text-align: center;
+            transition: var(--transition);
+            cursor: default;
+        }
+
+        .expertise-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+            border-color: var(--gold);
+        }
+
+        .expertise-icon {
+            font-size: 2.2rem;
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+
+        .expertise-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .expertise-card p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* ────────── Experience Timeline ────────── */
+        .timeline {
+            position: relative;
+            padding-left: 2.5rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--border);
+            border-radius: 1px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+            padding-bottom: 0.5rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -2.85rem;
+            top: 0.4rem;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--gold);
+            border: 3px solid var(--bg-cream);
+            box-shadow: 0 0 0 3px var(--gold-light);
+            z-index: 2;
+        }
+
+        .timeline-meta {
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 0.2rem;
+        }
+
+        .timeline-item h3 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+
+        .timeline-item .institution {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item p {
+            color: var(--text-medium);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        /* ────────── Skills Section ────────── */
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .skill-group h3 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gold-light);
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .skill-tag {
+            background: var(--bg-cream);
+            border: 1px solid var(--border);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-medium);
+            transition: var(--transition);
+        }
+
+        .skill-tag:hover {
+            background: var(--gold-light);
+            border-color: var(--gold);
+            color: var(--primary);
+        }
+
+        /* ────────── Contact Section ────────── */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .contact-info p {
+            color: var(--text-medium);
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-info a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .contact-info a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        .contact-email {
+            display: inline-block;
+            background: var(--bg-cream);
+            border: 1px solid var(--border);
+            padding: 0.7rem 1.4rem;
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .contact-email:hover {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+            text-decoration: none;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-visual {
+            text-align: center;
+            font-size: 6rem;
+            opacity: 0.7;
+        }
+
+        /* ────────── Footer ────────── */
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            background: var(--bg-white);
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* ────────── Responsive ────────── */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: rgba(255, 255, 255, 0.97);
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
+                border-bottom: 1px solid var(--border);
+                padding: 1rem 2rem;
+                gap: 0.2rem;
+                box-shadow: var(--shadow-md);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 0.7rem 1rem;
+                border-radius: 8px;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .about-grid,
+            .skills-container,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .about-highlights {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hero {
+                min-height: 70vh;
+                padding: 6rem 1.5rem 3rem;
+            }
+
+            .section {
+                padding: 3rem 1.5rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+
+            .timeline {
+                padding-left: 1.8rem;
+            }
+
+            .timeline-dot {
+                left: -2.1rem;
+                width: 12px;
+                height: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+
+            .btn {
+                padding: 0.65rem 1.3rem;
+                font-size: 0.85rem;
+            }
+
+            .contact-visual {
+                font-size: 4rem;
+            }
+        }
+
+        /* ────────── Print Styles ────────── */
+        @media print {
+            .nav,
+            .hero-cta,
+            .mobile-menu-btn,
+            .footer {
+                display: none;
+            }
+            body {
+                background: #fff;
+                color: #000;
+            }
+            .section {
+                padding: 1.5rem 0;
+                page-break-inside: avoid;
+            }
+            .hero {
+                min-height: auto;
+                padding: 2rem 0;
+                background: #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ────────── Navigation ────────── -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">Janani<span> B</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ────────── Hero Section ────────── -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">📖 Higher Education Faculty</span>
+            <h1>Janani <span class="highlight">B</span></h1>
+            <h2>Assistant Professor, Department of English</h2>
+            <p class="hero-tagline">
+                A dedicated and analytical English educator with over <strong>12 years</strong> of teaching experience
+                in higher education, specializing in instructing diverse learners in the English language and literature.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────── About Section ────────── -->
+    <section class="section section-alt" id="about">
+        <div class="section-inner">
+            <span class="section-label">About Me</span>
+            <h2 class="section-title">Dedicated Educator &amp; Researcher</h2>
+            <div class="section-line"></div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        With over <strong>12 years</strong> of enriching experience in higher education,
+                        I am a passionate Assistant Professor of English committed to shaping young minds
+                        through the power of language and literature. My teaching philosophy centers on
+                        fostering <strong>critical thinking</strong>, <strong>academic writing</strong> proficiency,
+                        and deep <strong>literary analysis</strong> skills among diverse student populations.
+                    </p>
+                    <p>
+                        I bring a proven track record of effective teaching, leadership, and research to every
+                        classroom. My approach is both qualitative and quantitative, ensuring holistic
+                        development while contributing meaningfully to institutional growth.
+                    </p>
+                    <p>
+                        I am actively seeking a faculty position in higher education where I can apply my
+                        academic knowledge, research capabilities, and diverse methodological expertise
+                        to make a lasting impact.
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <span class="highlight-number">12+</span>
+                        <span class="highlight-label">Years of Teaching Experience</span>
+                    </div>
+                    <div class="highlight-card">
+                        <span class="highlight-number">1000+</span>
+                        <span class="highlight-label">Students Mentored</span>
+                    </div>
+                    <div class="highlight-card">
+                        <span class="highlight-number">Diverse</span>
+                        <span class="highlight-label">Learner Specialization</span>
+                    </div>
+                    <div class="highlight-card">
+                        <span class="highlight-number">Research</span>
+                        <span class="highlight-label">Active Scholar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────── Expertise Section ────────── -->
+    <section class="section" id="expertise">
+        <div class="section-inner">
+            <span class="section-label">Areas of Expertise</span>
+            <h2 class="section-title">What I Bring to the Classroom</h2>
+            <div class="section-line"></div>
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <span class="expertise-icon">📝</span>
+                    <h3>Academic Writing</h3>
+                    <p>Guiding students to craft clear, persuasive, and well-structured academic prose.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">🧠</span>
+                    <h3>Critical Thinking</h3>
+                    <p>Developing analytical reasoning and evidence-based argumentation skills.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">📚</span>
+                    <h3>Literary Analysis</h3>
+                    <p>Deep exploration of texts across genres, periods, and cultural contexts.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">🌐</span>
+                    <h3>Diverse Learners</h3>
+                    <p>Inclusive pedagogy tailored to varied learning styles and backgrounds.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">📊</span>
+                    <h3>Research Methods</h3>
+                    <p>Proficient in both qualitative and quantitative research methodologies.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">🎯</span>
+                    <h3>Holistic Development</h3>
+                    <p>Fostering intellectual, emotional, and ethical growth in every student.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">🏛️</span>
+                    <h3>Institutional Growth</h3>
+                    <p>Contributing to curriculum design, accreditation, and academic leadership.</p>
+                </div>
+                <div class="expertise-card">
+                    <span class="expertise-icon">🗣️</span>
+                    <h3>Communication</h3>
+                    <p>Exceptional verbal and written communication for effective knowledge transfer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────── Experience Section ────────── -->
+    <section class="section section-alt" id="experience">
+        <div class="section-inner">
+            <span class="section-label">Professional Journey</span>
+            <h2 class="section-title">Teaching &amp; Academic Experience</h2>
+            <div class="section-line"></div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-meta">Present Role</span>
+                    <h3>Assistant Professor</h3>
+                    <p class="institution">Department of English — Higher Education Institution</p>
+                    <p>
+                        Leading undergraduate and postgraduate courses in English language and literature.
+                        Designing curriculum, mentoring students, conducting research, and actively
+                        participating in departmental and institutional development initiatives.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-meta">Previous Roles</span>
+                    <h3>English Educator &amp; Faculty Member</h3>
+                    <p class="institution">Various Higher Education Institutions</p>
+                    <p>
+                        Over 12 years of cumulative teaching experience across multiple institutions,
+                        consistently earning recognition for teaching excellence, student mentorship,
+                        and contributions to academic research and publications.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-meta">Ongoing</span>
+                    <h3>Research &amp; Scholarly Activity</h3>
+                    <p class="institution">Independent &amp; Collaborative Research</p>
+                    <p>
+                        Active engagement in literary research, conference presentations, and
+                        publication of scholarly articles. Applying both qualitative and quantitative
+                        methodologies to advance knowledge in English studies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────── Skills Section ────────── -->
+    <section class="section" id="skills">
+        <div class="section-inner">
+            <span class="section-label">Skills &amp; Competencies</span>
+            <h2 class="section-title">A Well-Rounded Skill Set</h2>
+            <div class="section-line"></div>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <h3>📖 Teaching &amp; Pedagogy</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Curriculum Design</span>
+                        <span class="skill-tag">Lesson Planning</span>
+                        <span class="skill-tag">Student Mentoring</span>
+                        <span class="skill-tag">Inclusive Teaching</span>
+                        <span class="skill-tag">Assessment Design</span>
+                        <span class="skill-tag">Classroom Management</span>
+                        <span class="skill-tag">E-Learning Tools</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>🔬 Research &amp; Analysis</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Qualitative Research</span>
+                        <span class="skill-tag">Quantitative Methods</span>
+                        <span class="skill-tag">Literary Criticism</span>
+                        <span class="skill-tag">Academic Publishing</span>
+                        <span class="skill-tag">Data Interpretation</span>
+                        <span class="skill-tag">Conference Presentations</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>💼 Leadership &amp; Organization</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Team Collaboration</span>
+                        <span class="skill-tag">Department Leadership</span>
+                        <span class="skill-tag">Event Coordination</span>
+                        <span class="skill-tag">Time Management</span>
+                        <span class="skill-tag">Strategic Planning</span>
+                        <span class="skill-tag">Positive Approach</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>🌍 Interpersonal Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Cross-Cultural Communication</span>
+                        <span class="skill-tag">Empathy &amp; Patience</span>
+                        <span class="skill-tag">Active Listening</span>
+                        <span class="skill-tag">Conflict Resolution</span>
+                        <span class="skill-tag">Public Speaking</span>
+                        <span class="skill-tag">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────── Contact Section ────────── -->
+    <section class="section section-alt" id="contact">
+        <div class="section-inner">
+            <span class="section-label">Get in Touch</span>
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="section-line"></div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p>
+                        I am always open to discussing new opportunities, collaborations, and
+                        academic initiatives. Whether you represent a higher education institution
+                        seeking a dedicated faculty member or a fellow academic interested in
+                        research collaboration, I would love to hear from you.
+                    </p>
+                    <p>
+                        <strong>Email:</strong>
+                        <br>
+                        <a href="mailto:janani.b@example.com">janani.b@example.com</a>
+                    </p>
+                    <p>
+                        <strong>Department:</strong> English
+                        <br>
+                        <strong>Specialization:</strong> English Language &amp; Literature
+                    </p>
+                    <a href="mailto:janani.b@example.com" class="contact-email">✉️ Send an Email</a>
+                </div>
+                <div class="contact-visual" aria-hidden="true">
+                    📖✨
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────── Footer ────────── -->
+    <footer class="footer">
+        <p>&copy; <span id="currentYear"></span> Janani B — Assistant Professor, Department of English.</p>
+        <p style="margin-top: 0.4rem;">
+            Dedicated to fostering holistic development through language and literature.
+        </p>
+    </footer>
+
+    <!-- ────────── Scripts ────────── -->
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        // Close mobile menu on link click
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.textContent = '☰';
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth reveal animation on scroll
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -40px 0px',
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.expertise-card, .highlight-card, .timeline-item, .skill-group').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>
+```
